@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>就活力診断テスト</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+  <main class="quiz-card" aria-labelledby="quiz-title">
+    <p class="eyebrow">就活の基礎力をチェック</p>
+    <h1 id="quiz-title">就活力診断テスト</h1>
+
+    <section id="quiz-screen">
+      <div class="progress-row">
+        <p id="progress-text">1 / 1問</p>
+        <div class="progress-bar" aria-hidden="true">
+          <span id="progress-fill"></span>
+        </div>
+      </div>
+
+      <h2 id="question-text"></h2>
+      <div id="options" class="options" role="radiogroup" aria-label="回答の選択肢"></div>
+      <p id="error-message" class="error" role="alert"></p>
+
+      <div class="navigation-buttons">
+        <button id="previous-button" class="secondary-button" type="button">
+          戻る
+        </button>
+        <button id="next-button" class="primary-button" type="button">
+          次へ
+        </button>
+        <button id="result-button" class="primary-button hidden" type="button">
+          診断結果を見る
+        </button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="hidden" aria-live="polite">
+      <p class="result-label">あなたの就活力偏差値は</p>
+      <p id="deviation-value" class="deviation-value"></p>
+      <p id="score-text" class="score-text"></p>
+      <p id="result-message" class="result-message"></p>
+      <div id="answer-review" class="answer-review"></div>
+      <button id="retry-button" class="secondary-button" type="button">
+        もう一度挑戦する
+      </button>
+    </section>
+  </main>
+
+  <script src="quiz-data.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
