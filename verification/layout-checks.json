@@ -1,0 +1,923 @@
+{
+  "date": "2026-10-04",
+  "layoutChecks": [
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "start-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "start-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "start-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 704.7999877929688,
+      "clientWidth": 753,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "start-screen",
+      "scrollWidth": 753,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 820,
+      "clientWidth": 1009,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "start-screen",
+      "scrollWidth": 1009,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 820,
+      "clientWidth": 1425,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "start-screen",
+      "scrollWidth": 1425,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "result-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "result-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "result-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 704.7999877929688,
+      "clientWidth": 753,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "result-screen",
+      "scrollWidth": 753,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 820,
+      "clientWidth": 1009,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "result-screen",
+      "scrollWidth": 1009,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 820,
+      "clientWidth": 1425,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "result-screen",
+      "scrollWidth": 1425,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    },
+    {
+      "cardWidth": 328,
+      "clientWidth": 360,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 360,
+      "smallTargets": [],
+      "width": 375
+    },
+    {
+      "cardWidth": 343.20001220703125,
+      "clientWidth": 375,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "width": 390
+    },
+    {
+      "cardWidth": 383.2000122070313,
+      "clientWidth": 415,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 415,
+      "smallTargets": [],
+      "width": 430
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 768,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "width": 768
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1024,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "width": 1024
+    },
+    {
+      "cardWidth": 720,
+      "clientWidth": 1440,
+      "clippedControls": [],
+      "overflow": false,
+      "screen": "question-screen",
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "width": 1440
+    }
+  ],
+  "browserCases": [
+    {
+      "case": "B",
+      "title": "まずは企業分析を深めよう！",
+      "scores": [
+        "75%",
+        "33%",
+        "67%"
+      ]
+    },
+    {
+      "case": "C",
+      "title": "選考対策を始めよう！",
+      "scores": [
+        "75%",
+        "67%",
+        "33%"
+      ]
+    },
+    {
+      "case": "all zero",
+      "title": "自己分析から始めよう！",
+      "scores": [
+        "0%",
+        "0%",
+        "0%"
+      ],
+      "layout": {
+        "cardWidth": 328,
+        "clientWidth": 360,
+        "clippedControls": [],
+        "overflow": false,
+        "screen": "result-screen",
+        "scrollWidth": 360,
+        "smallTargets": [],
+        "width": 375
+      }
+    },
+    {
+      "case": "all complete",
+      "title": "自己分析を、もう一歩深めよう！",
+      "scores": [
+        "100%",
+        "100%",
+        "100%"
+      ],
+      "layout": {
+        "cardWidth": 328,
+        "clientWidth": 360,
+        "clippedControls": [],
+        "overflow": false,
+        "screen": "result-screen",
+        "scrollWidth": 360,
+        "smallTargets": [],
+        "width": 375
+      }
+    },
+    {
+      "case": "company/selection tie",
+      "title": "まずは企業分析を深めよう！",
+      "scores": [
+        "75%",
+        "33%",
+        "33%"
+      ],
+      "layout": {
+        "cardWidth": 328,
+        "clientWidth": 360,
+        "clippedControls": [],
+        "overflow": false,
+        "screen": "result-screen",
+        "scrollWidth": 360,
+        "smallTargets": [],
+        "width": 375
+      }
+    }
+  ],
+  "errors": []
+}
