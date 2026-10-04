@@ -2,24 +2,24 @@
 const CAREER_CHECK_DATA = {
   categories: {
     selfAnalysis: {
-      label: "自己分析", title: "自己分析から始めよう！", action: "自分史を作ってみよう",
+      label: "自己分析", title: "まずは、自己分析から", action: "自分史を作ってみよう",
       description: "過去の経験を振り返り、「どんな時に頑張れたか」「何を大切にしてきたか」を整理すると、自分の軸が見つけやすくなります。",
-      tip: "小さな一歩：印象に残っている経験を3つ、書き出してみる。"
+      tip: "印象に残っている経験を3つ、書き出すところから始めてみましょう。"
     },
     companyResearch: {
-      label: "企業分析", title: "まずは企業分析を深めよう！", action: "気になる3社を比べてみよう",
+      label: "企業分析", title: "企業分析を深めてみよう", action: "気になる3社を比べてみよう",
       description: "事業内容・強み・働き方・社員の声などを比較し、「なぜその会社なのか」を自分の言葉で整理してみましょう。",
-      tip: "小さな一歩：気になる3社の採用ページを開いてみる。"
+      tip: "まずは気になる3社の採用ページを開いてみましょう。"
     },
     selectionPrep: {
-      label: "選考対策", title: "選考対策を始めよう！", action: "一度、模擬面接をしてみよう",
+      label: "選考対策", title: "選考対策に取り組んでみよう", action: "一度、模擬面接をしてみよう",
       description: "頭の中で考えるだけではなく、実際に声に出すことで、伝わりにくい部分が見つかります。先輩や友人に聞いてもらうところから始めてみましょう。",
-      tip: "小さな一歩：自己紹介を1分、声に出して話してみる。"
+      tip: "自己紹介を1分、声に出して話すところから始めてみましょう。"
     }
   },
   // Explicit ranking decides ties, independently of question/object order.
   priorityOrder: ["selfAnalysis", "companyResearch", "selectionPrep"],
-  options: [{ label: "はい", value: 1 }, { label: "まだ", value: 0 }],
+  options: [{ label: "はい", value: 1 }, { label: "いいえ", value: 0 }],
   questions: [
     { id: "self-01", category: "selfAnalysis", question: "これまでの経験を振り返って、自分史を作ったことがありますか？" },
     { id: "self-02", category: "selfAnalysis", question: "自分の強みを、具体的な経験とセットで説明できますか？" },

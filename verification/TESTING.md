@@ -11,13 +11,13 @@
 | 未回答で進めない | PASS | 次へはdisabled。操作要求もdisabledとして拒否され、Q1のまま |
 | 回答 → 次へ | PASS | Spaceで選択、次へが有効になりEnterでQ2へ |
 | Q3 → 戻る → Q2 | PASS | Q2の「はい」がaria-pressed=trueで保持 |
-| 回答変更 | PASS | 「まだ」へ変更後、進んで戻っても変更を保持。「はい」はfalse |
+| 回答変更 | PASS | 「いいえ」へ変更後、進んで戻っても変更を保持。「はい」はfalse |
 | Q10 → 結果 | PASS | 最終ボタン「診断結果を見る」、結果見出しへフォーカス |
 | ケースA | PASS | 25 / 67 / 67 → 自己分析 |
 | ケースB | PASS | 75 / 33 / 67 → 企業分析 |
 | ケースC | PASS | 75 / 67 / 33 → 選考対策 |
 | 同点 | PASS | 75 / 33 / 33 → 企業分析。全0・全100 → 自己分析 |
-| 全100の文言 | PASS | 「自己分析を、もう一歩深めよう！」と準備を認める文言 |
+| 全100の文言 | PASS | 「自己分析をもう一歩深めよう」と準備を認める文言 |
 | retry | PASS | STARTへ戻る。再開時Q1、選択false/false、進捗0%、次へ・戻るdisabled、旧結果行0 |
 | keyboard | PASS | Tabで選択肢・次へへ移動、Spaceで回答、Enterで進む。選択時にDOMを置換せずフォーカス保持 |
 | Console errors / warnings | PASS | 0 / 0 |
@@ -26,16 +26,16 @@
 ## レスポンシブ
 
 375 / 390 / 430 / 768 / 1024 / 1440pxで確認。
-START・Q1〜Q10・RESULT等、84件のレイアウト観測で以下すべてPASS。
+START・Q1〜Q10・RESULT等、126件のレイアウト観測で以下すべてPASS。
 
 - documentのscrollWidthがclientWidthを超えない
 - 操作ボタン・CTAの高さ44px以上
 - ボタン・CTA内に横方向の文字切れなし
-- 質問画面の最大幅720px、開始・結果の最大幅820px
+- すべての画面の本文最大幅720px
 - 長いQ7、Q10の結果ボタン、3カテゴリーのスコア表示が収まる
 
 DOMで幅を計測し、375pxと1440pxの画面を画像でレビューしました。
-結果の見出しとアクションタイトルの不自然な末尾改行を調整済みです。
+ユーザーの要望に合わせ、回答を「はい／いいえ」に変更。英語の飾り見出し、イラスト、大きな丸角、カードの重なりを撤廃し、本文・区切り線を中心に再構成しました。結果の具体的な取り組みをスコアより先に表示します。
 CSSでfocus-visibleとprefers-reduced-motionに対応し、選択状態は色と「選択中」の両方で表示。
 スクリーンリーダー対応は見出しフォーカス・role=status・aria-pressed・progressbar属性を確認。
 VoiceOver/NVDAおよび実機OSでの読み上げ・操作は未実施です。
@@ -50,9 +50,9 @@ D/Eは自己分析4問で発生しない33/67を含むため、指定された�
 
 - start-desktop.jpg（1440px）
 - question-desktop.jpg（1440px）
-- result-desktop.jpg（1440px・企業分析）
+- result-desktop.jpg（1440px・自己分析）
 - start-mobile.jpg（375px）
 - question-mobile.jpg（375px・変更した回答を保持）
-- result-mobile.jpg（375px・選考対策）
+- result-mobile.jpg（375px・自己分析）
 
 静的な画面キャプチャはfull pageで保存。個人情報は入力・収集していません。

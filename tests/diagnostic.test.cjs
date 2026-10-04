@@ -14,6 +14,7 @@ test("fixed 10 unique questions; 4/3/3 categories and binary answers", () => {
   assert.equal(new Set(data.questions.map(q => q.id)).size, 10);
   assert.deepEqual(keys.map(key => data.questions.filter(q => q.category === key).length), [4, 3, 3]);
   assert.deepEqual(data.options.map(o => o.value), [1, 0]);
+  assert.deepEqual(data.options.map(o => o.label), ["はい", "いいえ"]);
 });
 for (const [name, counts, expected, priority] of [
   ["A", [1, 2, 2], [25, 67, 67], "selfAnalysis"],

@@ -32,10 +32,10 @@ function getResultContent(categoryKey, categories, scores) {
   const allPrepared = Object.values(scores).every(score => score === 100);
   return {
     ...content,
-    title: allPrepared ? `${content.label}を、もう一歩深めよう！` : content.title,
+    title: allPrepared ? `${content.label}をもう一歩深めよう` : content.title,
     message: allPrepared
-      ? "3つの分野すべてで準備を進められていますね。これまでの経験をもう一度振り返って、自分の軸をさらに磨いてみましょう。"
-      : "今は、ここから始めればOK。ひとつずつ取り組むことで、次の一歩が見えてきます。"
+      ? "3つの分野すべてで準備が進んでいます。これまでの経験を振り返り、自分の軸をもう一度整理してみましょう。"
+      : `回答から、次に取り組む分野として${content.label}をおすすめします。以下の方法を参考に、準備を進めてみてください。`
   };
 }
 
@@ -85,7 +85,7 @@ function initializeDiagnostic(data) {
   function renderQuestion() {
     const index = state.currentQuestionIndex;
     const question = questions[index];
-    byId("progress-text").textContent = `Q ${String(index + 1).padStart(2, "0")} / ${questions.length}`;
+    byId("progress-text").textContent = `${index + 1}問目 / ${questions.length}問`;
     byId("category-label").textContent = categories[question.category].label;
     byId("question-text").textContent = question.question;
     byId("options").replaceChildren();
@@ -97,7 +97,6 @@ function initializeDiagnostic(data) {
       const mark = document.createElement("span");
       mark.className = "option-mark";
       mark.setAttribute("aria-hidden", "true");
-      mark.textContent = option.value === 1 ? "✓" : "○";
       const label = document.createElement("span");
       label.className = "option-label";
       label.textContent = option.label;
@@ -113,7 +112,7 @@ function initializeDiagnostic(data) {
       byId("options").append(button);
     });
     previousButton.disabled = index === 0;
-    nextButton.textContent = index === questions.length - 1 ? "診断結果を見る" : "次へ →";
+    nextButton.textContent = index === questions.length - 1 ? "診断結果を見る" : "次へ";
     status.textContent = "";
     updateAnswerState();
   }
@@ -147,7 +146,7 @@ function initializeDiagnostic(data) {
       if (key === priority) {
         const badge = document.createElement("span");
         badge.className = "score-badge";
-        badge.textContent = "次の一歩";
+        badge.textContent = "おすすめの分野";
         label.append(badge);
         row.classList.add("priority-score");
       }
