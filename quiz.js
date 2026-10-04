@@ -80,6 +80,13 @@ function initializeDiagnostic(data) {
     byId("progress-bar").setAttribute("aria-valuenow", String(percentage));
     byId("progress-bar").setAttribute("aria-valuetext", `${questions.length}問中${answeredCount}問回答済み`);
     byId("progress-fill").style.width = `${percentage}%`;
+    byId("category-steps").querySelectorAll("li").forEach(step => {
+      const complete = questions.filter(item => item.category === step.dataset.category)
+        .every(item => state.answers[item.id] === 0 || state.answers[item.id] === 1);
+      step.classList.toggle("complete", complete);
+      step.querySelector(".step-number").textContent = complete ? "✓" : step.dataset.number;
+      step.querySelector(".sr-only").textContent = complete ? "（回答済み）" : "";
+    });
   }
 
   function renderQuestion() {
@@ -87,6 +94,22 @@ function initializeDiagnostic(data) {
     const question = questions[index];
     byId("progress-text").textContent = `${index + 1}問目 / ${questions.length}問`;
     byId("category-label").textContent = categories[question.category].label;
+    byId("category-steps").replaceChildren();
+    priorityOrder.forEach((key, stepIndex) => {
+      const step = document.createElement("li");
+      step.dataset.category = key;
+      step.dataset.number = String(stepIndex + 1);
+      if (key === question.category) step.setAttribute("aria-current", "step");
+      const number = document.createElement("span");
+      number.className = "step-number";
+      number.setAttribute("aria-hidden", "true");
+      const label = document.createElement("span");
+      label.textContent = categories[key].label;
+      const completion = document.createElement("span");
+      completion.className = "sr-only";
+      step.append(number, label, completion);
+      byId("category-steps").append(step);
+    });
     byId("question-text").textContent = question.question;
     byId("options").replaceChildren();
     options.forEach(option => {

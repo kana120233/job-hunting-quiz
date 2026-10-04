@@ -20,22 +20,26 @@
 | 全100の文言 | PASS | 「自己分析をもう一歩深めよう」と準備を認める文言 |
 | retry | PASS | STARTへ戻る。再開時Q1、選択false/false、進捗0%、次へ・戻るdisabled、旧結果行0 |
 | keyboard | PASS | Tabで選択肢・次へへ移動、Spaceで回答、Enterで進む。選択時にDOMを置換せずフォーカス保持 |
+| 3分野のステップ | PASS | Q5で自己分析が回答済み、企業分析が現在。全10問回答で3分野完了、retryで0分野へリセット |
 | Console errors / warnings | PASS | 0 / 0 |
 | CTA | PASS | https://me-mories.jp/ 。公式サイトのリンクと一致、noopener noreferrer付き |
 
 ## レスポンシブ
 
 375 / 390 / 430 / 768 / 1024 / 1440pxで確認。
-START・Q1〜Q10・RESULT等、126件のレイアウト観測で以下すべてPASS。
+START・Q1〜Q10（未回答／回答済み）・RESULT・RETRY、138件のレイアウト観測で以下すべてPASS。
 
 - documentのscrollWidthがclientWidthを超えない
-- 操作ボタン・CTAの高さ44px以上
+- 操作ボタン・CTA・ヘッダーロゴリンクの高さ44px以上
 - ボタン・CTA内に横方向の文字切れなし
-- すべての画面の本文最大幅720px
+- 開始・結果カード最大幅820px、質問カード最大幅720px
+- スマホのタイトルと準備ノートイラストに重なりなし
 - 長いQ7、Q10の結果ボタン、3カテゴリーのスコア表示が収まる
 
 DOMで幅を計測し、375pxと1440pxの画面を画像でレビューしました。
-ユーザーの要望に合わせ、回答を「はい／いいえ」に変更。英語の飾り見出し、イラスト、大きな丸角、カードの重なりを撤廃し、本文・区切り線を中心に再構成しました。結果の具体的な取り組みをスコアより先に表示します。
+ユーザーの要望に合わせ、最初のカード型UIを復元。「はい／いいえ」は維持しました。
+Duolingo参考ページの親しみやすさ・太めの輪郭・押し心地をTKFのネイビーとオレンジに適用。
+オリジナルの準備ノート、3分野の進捗表示、完了時のねぎらいを追加しました。
 CSSでfocus-visibleとprefers-reduced-motionに対応し、選択状態は色と「選択中」の両方で表示。
 スクリーンリーダー対応は見出しフォーカス・role=status・aria-pressed・progressbar属性を確認。
 VoiceOver/NVDAおよび実機OSでの読み上げ・操作は未実施です。
@@ -52,7 +56,7 @@ D/Eは自己分析4問で発生しない33/67を含むため、指定された�
 - question-desktop.jpg（1440px）
 - result-desktop.jpg（1440px・自己分析）
 - start-mobile.jpg（375px）
-- question-mobile.jpg（375px・変更した回答を保持）
+- question-mobile.jpg（375px・Q1「はい」選択済み）
 - result-mobile.jpg（375px・自己分析）
 
 静的な画面キャプチャはfull pageで保存。個人情報は入力・収集していません。
